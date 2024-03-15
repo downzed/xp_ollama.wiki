@@ -36,7 +36,7 @@ To explore contextual continuity in text generation with the Ollama library in R
 
 #### Setup
 - Incorporated `ollama-rs` for interaction with the Ollama text generation library.
-- Utilized `simple_fs` for file operations, specifically saving JSON data for debugging.
+- Utilized `simple-fs` for file operations, specifically saving JSON data for debugging.
 - Defined a model constant within `xp_ollama`.
 
 #### Procedure
@@ -62,7 +62,7 @@ This experiment shed light on the advanced capabilities of the Ollama library, p
 To create an interactive chat interface using the Ollama library, allowing real-time conversation between a user and an AI assistant within a Rust console application.
 
 #### Setup
-- Used the `ollama_rs` crate for Ollama's chat functionalities.
+- Used the `ollama-rs` crate for Ollama's chat functionalities.
 - Employed asynchronous I/O from `tokio::io` for non-blocking input and output operations.
 
 #### Procedure
@@ -89,8 +89,8 @@ This experiment highlighted the practicality of using the Ollama library for bui
 The goal is to explore the generation and management of text embeddings using the Ollama library, focusing on their asynchronous generation, storage, and subsequent parsing in a Rust framework.
 
 #### Setup
-- Leverages `ollama_rs` for embedding generation with the Ollama library.
-- Employs `simple_fs` and `tokio::fs` for asynchronous file handling.
+- Leverages `ollama-rs` for embedding generation with the Ollama library.
+- Employs `simple-fs` and `tokio::fs` for asynchronous file handling.
 - Utilizes constants from `xp_ollama` for model and directory configurations.
 
 #### Procedure
@@ -119,7 +119,7 @@ This ongoing experiment is pivotal in understanding the practical aspects of wor
 To innovate within the Ollama-powered chat application by enabling the model to trigger internal Rust functions based on chat interactions. This aims to seamlessly blend AI-generated chat responses with functional Rust programming, creating a versatile, interactive environment where chat inputs can lead to actionable, programmatic outcomes.
 
 #### Setup
-- Incorporates the `ollama_rs` library for complex chat and generation capabilities.
+- Incorporates the `ollama-rs` library for complex chat and generation capabilities.
 - Integrates `tokio` for asynchronous operations, ensuring responsive and non-blocking user interactions.
 - Structures the application to interpret specific chat inputs as commands to invoke internal Rust functions, such as mathematical operations or file manipulations.
 
