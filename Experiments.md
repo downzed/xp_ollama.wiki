@@ -112,3 +112,32 @@ The goal is to explore the generation and management of text embeddings using th
 This ongoing experiment is pivotal in understanding the practical aspects of working with text embeddings in Rust, offering insights into advanced data processing and machine learning applications.
 
 ***
+
+### Experiment 5: Function Invocation within Model Responses (Ongoing)
+
+#### Objective
+To innovate within the Ollama-powered chat application by enabling the model to trigger internal Rust functions based on chat interactions. This aims to seamlessly blend AI-generated chat responses with functional Rust programming, creating a versatile, interactive environment where chat inputs can lead to actionable, programmatic outcomes.
+
+#### Setup
+- Incorporates the `ollama_rs` library for complex chat and generation capabilities.
+- Integrates `tokio` for asynchronous operations, ensuring responsive and non-blocking user interactions.
+- Structures the application to interpret specific chat inputs as commands to invoke internal Rust functions, such as mathematical operations or file manipulations.
+
+#### Procedure
+1. **Interactive Interface**: Launches with an engaging ASCII banner and a user prompt, guiding users on how to interact with the chat application.
+2. **Command Parsing**: Employs a dynamic parsing mechanism to differentiate between standard chat inputs and specific commands intended to trigger internal functions.
+3. **Function Mapping**: Maps certain text inputs or structured commands from the chat interface to corresponding Rust functions, enabling direct user control over application functionalities.
+4. **AI-Function Integration**: Utilizes the Ollama model's responses not just for conversational purposes but also as directives for internal function calls, effectively blending AI-driven interaction with programmatic actions.
+5. **Feedback Loop**: Ensures that the outcomes of function invocations are communicated back to the user through the chat interface, maintaining a coherent and interactive session.
+
+#### Current Progress
+- Established a foundational chat interface capable of handling dynamic user inputs.
+- Initial implementation of command parsing to distinguish between chat interactions and function invocation commands.
+- Basic integration of function calls within the chat flow, allowing users to interact with the application in a more meaningful and impactful way.
+
+#### Next Steps
+- Refine the command parsing logic to more accurately interpret and route commands for function invocation.
+- Expand the range of internal functions that can be triggered through the chat, covering a broader spectrum of functionalities.
+- Enhance the AI's ability to understand and process function invocation commands, making the chat interface more intuitive and powerful.
+
+This ongoing exploration aims to transcend traditional chatbot capabilities, forging a novel interface where AI-driven chat not only informs and entertains but also acts as a conduit for executing practical, internal functions within a Rust application.
